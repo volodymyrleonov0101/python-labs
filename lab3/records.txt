@@ -1,0 +1,8 @@
+level1.txt;Вова;52;80
+level2.txt;Вова;49;70
+level1.txt;Djdf;44;80
+level2.txt;Djdf;31;70
+level1.txt;Вова;34;80
+level2.txt;Вова;59;70
+level1.txt;Игрок;54;80
+level2.txt;Игрок;31;70
